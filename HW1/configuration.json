@@ -1,0 +1,26 @@
+{
+  "paths": {
+    "pdf_file": "./files/Национальная_стратегия_развития_ИИ_2024.pdf",
+    "llm_model_dir": "./models/Qwen3-1.7B",
+    "embedding_model_dir": "./models/multilingual-e5-large"
+  },
+
+  "system": {
+    "thinking_mode": false,
+    "device": "auto"
+  },
+
+  "retrieval": {
+    "chunk_size": 500,
+    "chunk_overlap": 120,
+    "k": 10,
+    "lambda_mult": 0.7
+  },
+
+  "generation": {
+    "max_new_tokens": 1024,
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "do_sample": false
+  }
+}
